@@ -1,0 +1,7 @@
+{
+  "name": "Say the Word on Beat",
+  "description": "A rhythmic word game where you name items in sync with a beat. Create custom challenges with AI-generated themes!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
